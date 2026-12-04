@@ -1,0 +1,10 @@
+---
+name: feature-delivery
+description: Coordinate one Markdown feature request through grill-me clarification, GitHub issues, implementation, independent testing, and pull request delivery.
+---
+
+1. Accept a Markdown request under `feature-requests/`. Turn any other input into a draft using [the request template](../../../feature-requests/template.md) before opening issues or writing application code. Read the linked material under `doc/` and its sources. Verify dependencies. For the course, work on FR-01 through FR-13 in order and confirm completion through a merged GitHub PR linked to each request. Resume an existing feature branch or PR when present.
+2. Before planning issues, use [grill-me](../grill-me/SKILL.md) for unresolved scope, dependencies, acceptance criteria or required tests. If the client cannot invoke the Skill tool, follow the local [grilling instructions](../grilling/SKILL.md) directly. Ask the requester rather than guessing. Record the agreed answers and test contract in the Markdown request. If a required source is unavailable, record the blocker and stop at the active request.
+3. Delegate drafting to **Issue Planner**. Review its drafts and use [github-issues](../github-issues/SKILL.md) to publish or reuse all required issues before implementation. For an issue-only request, report the URLs and stop.
+4. Use [github-cycle](../github-cycle/SKILL.md) to start or resume the one branch for this request. Put the agreed Markdown and its GitHub issue links on that branch. Give **Feature Implementer** the request, issue bodies, and branch. When implementation is ready, have **Feature Test Agent** independently verify the staged snapshot. Resolve failed or blocked checks before publishing. Repeat verification after any staged change.
+5. Use [github-cycle](../github-cycle/SKILL.md) for commit, push, PR and verified integration. Continue to the next course request only after confirming this one is merged, and only when the user requested sequential delivery.

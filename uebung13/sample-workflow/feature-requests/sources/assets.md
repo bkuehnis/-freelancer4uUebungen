@@ -1,0 +1,28 @@
+# Begleitdateien
+
+Markdown-Verweise auf die ergänzenden Originaldateien unter `doc/`.
+
+- [Uebung-05-meix/3SE2-Uebung-5-Loesung/freelancer4u-hs26-frontend-solution_week_05.zip](Uebung-05-meix__3SE2-Uebung-5-Loesung__freelancer4u-hs26-frontend-solution_week_05.zip.md)
+- [Uebung-05-meix/Start-Code/Freelancer Starter.postman_collection.json](Uebung-05-meix__Start-Code__Freelancer%20Starter.postman_collection.json.md)
+- [Uebung-05-meix/Start-Code/freelancer4u-frontend.zip](Uebung-05-meix__Start-Code__freelancer4u-frontend.zip.md)
+- [Uebung-06/Dateien/backend/SecurityConfig.java](Uebung-06__Dateien__backend__SecurityConfig.java.md)
+- [Uebung-06/Dateien/backend/UserService.java](Uebung-06__Dateien__backend__UserService.java.md)
+- [Uebung-06/Dateien/frontend/src/hooks.server.js](Uebung-06__Dateien__frontend__src__hooks.server.js.md)
+- [Uebung-06/Dateien/frontend/src/lib/server/auth.service.js](Uebung-06__Dateien__frontend__src__lib__server__auth.service.js.md)
+- [Uebung-06/Dateien/frontend/src/routes/+layout.server.js](Uebung-06__Dateien__frontend__src__routes__%2Blayout.server.js.md)
+- [Uebung-06/Dateien/frontend/src/routes/login/+page.server.js](Uebung-06__Dateien__frontend__src__routes__login__%2Bpage.server.js.md)
+- [Uebung-06/Dateien/frontend/src/routes/login/+page.svelte](Uebung-06__Dateien__frontend__src__routes__login__%2Bpage.svelte.md)
+- [Uebung-06/Dateien/frontend/src/routes/logout/+page.server.js](Uebung-06__Dateien__frontend__src__routes__logout__%2Bpage.server.js.md)
+- [Uebung-06/Dateien/frontend/src/routes/signup/+page.server.js](Uebung-06__Dateien__frontend__src__routes__signup__%2Bpage.server.js.md)
+- [Uebung-06/Dateien/frontend/src/routes/signup/+page.svelte](Uebung-06__Dateien__frontend__src__routes__signup__%2Bpage.svelte.md)
+- [Uebung-06/figrues/combined-issue-1 - Kopie.png](Uebung-06__figrues__combined-issue-1%20-%20Kopie.png.md)
+- [Uebung-06/figrues/combined-issue-1.png](Uebung-06__figrues__combined-issue-1.png.md)
+- [Uebung-06/figrues/combined-issue-2.png](Uebung-06__figrues__combined-issue-2.png.md)
+- [Uebung-06/figrues/combined-issue-3.png](Uebung-06__figrues__combined-issue-3.png.md)
+- [Uebung-06/figrues/combined-issue-4.png](Uebung-06__figrues__combined-issue-4.png.md)
+- [Uebung-06/figrues/combined-issue-5.png](Uebung-06__figrues__combined-issue-5.png.md)
+- [Uebung-06/figrues/frontend-1.png](Uebung-06__figrues__frontend-1.png.md)
+- [Uebung-06/figrues/frontend-2.png](Uebung-06__figrues__frontend-2.png.md)
+- [Uebung-06/figrues/frontend-issues-1.png](Uebung-06__figrues__frontend-issues-1.png.md)
+- [Uebung-9-meix/Solution/freelancer4u-hs26-solution-exercise-09.zip](Uebung-9-meix__Solution__freelancer4u-hs26-solution-exercise-09.zip.md)
+- [uc-diagram.drawio.svg](uc-diagram.drawio.svg.md)
