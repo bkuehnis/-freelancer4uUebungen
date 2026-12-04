@@ -5,7 +5,7 @@
 Diese Übung besteht aus vier Teilen:
 1. **Grundlagen verstehen:** MCP, Skills und Hooks anhand offizieller Dokumentation nachlesen.
 2. **GitHub MCP nutzen:** GitHub MCP Server einrichten und ein erstes Issue erstellen.
-3. **Skills bauen und testen:** Einen einfachen Skill (`/grill-me`).
+3. **Skills bauen und testen:** Die Skills `/grill-me` und `grilling`.
 4. **Feature-Workflow automatisieren:** Einen Skill bauen, der aus einer Feature-Beschreibung ein GitHub-Issue erstellt und die Umsetzung bis Commit/Push inklusive Issue-Verknüpfung vorbereitet.
 
 ---
@@ -45,18 +45,19 @@ Installiere und konfiguriere den GitHub MCP Server (Remote):
 
 ## ✨ Teil 3: Skills erstellen und testen
 
-### 3.1 Einfachen Skill `/grill-me` erstellen
+### 3.1 Skills `/grill-me` und `grilling` erstellen
 
 Nutze diesen Skill als Vorlage:
 
+- https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling
 - https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
 
-Erstelle einen eigenen Skill `/grill-me`, der bei unklaren oder zu vagen Anforderungen aktiv kritische Rückfragen stellt.
+Erstelle einen eigenen Skill `/grill-me`, der bei unklaren oder zu vagen Anforderungen aktiv kritische Rückfragen stellt. Zusätzlich wird der Skill `grilling` benötigt. Stelle sicher, dass beide Skills in deinem Projekt verfügbar sind.
 
 
 ### 3.2 Aufgabenstellung
 
-1. Implementiere beide Skills in deinem Projekt.
+1. Implementiere beziehungsweise integriere die Skills `/grill-me` und `grilling` in deinem Projekt.
 2. Teste `/grill-me` mit einer absichtlich unklaren Aufgabenbeschreibung.
 
 ---
